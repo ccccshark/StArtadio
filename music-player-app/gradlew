@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+
+DIR=$(cd "$(dirname "$0")" && pwd)
+if [ -x "$DIR/gradle/bin/gradle" ]; then
+  "$DIR/gradle/bin/gradle" "$@"
+else
+  gradle "$@"
+fi
